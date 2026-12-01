@@ -8,8 +8,8 @@ import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.math.Vec3d;
 
 public class ArrowFieldItem extends StrikeItem {
-    private static final int ARROWS = 250;
-    private static final double RADIUS = 35.0;    // Range
+    private static final int ARROWS = 1000;
+    private static final double RADIUS = 100.0;    // Range
     private static final double SPEED = 8.0;      // blocks per tick
     private static final double DAMAGE = 8.0;     // about 64 raw damage per arrow
     private static final double HEIGHT = 80.0;
